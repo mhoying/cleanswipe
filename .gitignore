@@ -1,0 +1,29 @@
+# Gradle
+.gradle/
+build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.ap_
+*.aab
+*.dex
+
+# Signing keys (NEVER commit)
+*.jks
+*.keystore
+keystore.properties
+
+# OS / Editor
+.DS_Store
+*~
+*.swp
+*.swo
+.vim/
